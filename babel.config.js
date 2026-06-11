@@ -3,7 +3,7 @@ module.exports = function (api) {
     [
       'module:@react-native/babel-preset',
       // @see https://solanacookbook.com/integrations/react-native.html
-      { unstable_transformProfile: 'hermes-stable' },
+      { unstable_transformProfile: 'hermes-stable', enableBabelRuntime: '7.28.4' },
     ],
   ];
   const plugins = [
